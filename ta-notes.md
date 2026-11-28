@@ -149,9 +149,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    (proposed: log project hours, all projects); open caught-call questions (ahead by position or on
    track; name or position in the call); the milestone's "done" (proposed: spoken, a real race,
    left on the whole time, calls right).
-7. **Rig close script** (11-26, tooling, Claude wrote it): `C:\Users\chris\scripts\Close-Rig.ps1` (+ `.cmd` for
-   Stream Deck), not in a repo. Open with him: did he set Discord in/out to Default and point the Stream Deck button
-   at it; does AC/LMU actually close (process names guessed); 5 s grace or 2 s; matching Open-Rig script?
+7. **Rig scripts** (11-26/28, tooling, Claude wrote them): `C:\Users\chris\scripts\Close-Rig.ps1` (not in a repo) +
+   `Close-Rig.cmd`, `Desk-Audio.cmd`, `VR-Audio.cmd`, `AirPods-Audio.cmd` for Stream Deck. Open with him: Discord in/out
+   set to Default? Buttons repointed? **AirPods untested** (shared 20 s wait written, not timed; needs them connected).
+   Lint unverified since 11-28 (PSScriptAnalyzer gone; he installs, Claude lints). 5 s grace or 2 s?
 
 **Keep replies short.** Put the task in the **final** message, never mid-turn.
 
