@@ -159,5 +159,6 @@ his data and current numbers, not the concept. Close the gap instead of hedging.
 | [otto-the-robot](https://github.com/nosv1/otto-the-robot) | **Otto**, a ROS 2 robot. First mission: red-team his own defense (patrol robots guard a goal; Otto tries to reach it unseen), C++ | setup done 10-17, HW1 started 10-23; quiet since 10-28 — [notes](ideas/stealth-goal-seeker.md) |
 | — | E-ink temp/humidity PCB, with his brother Seth | schematic done, footprints part-way; untouched since 10-11 — [notes](ideas/eink-sensor-pcb.md) |
 | — | Motorcycle telemetry | idea — [notes](ideas/motorcycle-telemetry.md) |
+| — | Throwable bowling fitting ball, with his pro shop guy and maybe Seth | idea 11-28, no repo; he designs — [brief](bowling/brief.md), [log](ta-notes/sessions/2026-11.md) |
 | — | Sim-racing rig accessories, with Seth (he designs, 3D printer; Chris is the customer) | idea 11-22, no repo; top pick brake elastomer kits for new load-cell pedals — [log](ta-notes/sessions/2026-11.md) |
 | [sra-insights](https://github.com/nosv1/sra-insights), [sra_data](https://github.com/nosv1/sra_data) | His sim-racing league stats site (Heroku) and the race-results graph behind it (Neo4j on a Raspberry Pi) | his, before the hub; last work 05-2026 |

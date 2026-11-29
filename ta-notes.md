@@ -110,6 +110,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 - **Sim-racing rig accessories with Seth** (idea 11-22, no repo): came out of Seth's "$1k/week business" question
   after Chris said a dealer-tooling service would drain him. Seth designs and 3D-prints, Chris is the customer.
   Plan: a 30-minute competition check per item, then 10 sales in a month or kill it. Details: sessions/2026-11.md 11-22.
+- **Throwable fitting ball** (idea 11-28, from his pro shop guy Q; Seth may build): adjustable span/pitch/holes, thrown
+  on the lane, for fit not reaction. He's designing (instructor mode). Domain facts: [bowling/brief.md](bowling/brief.md).
+  Topic open, his call; no idea note yet. State, his owed answer, and questions for Q: sessions/2026-11.md 11-28.
 - **Earlier work, his own:** [sra-insights](https://github.com/nosv1/sra-insights) (league stats site, last work 05-2026)
   and [sra_data](https://github.com/nosv1/sra_data) (2025, the Neo4j race graph behind it). Now listed in the README.
 - Other ideas: [motorcycle telemetry](ideas/motorcycle-telemetry.md). Orbital path planning was active 10-07;
@@ -151,6 +154,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    `Close-Rig.cmd`, `Desk-Audio.cmd`, `VR-Audio.cmd`, `AirPods-Audio.cmd` for Stream Deck. Open with him: Discord in/out
    set to Default? Buttons repointed? **AirPods untested** (shared 20 s wait written, not timed; needs them connected).
    Lint unverified since 11-28 (PSScriptAnalyzer gone; he installs, Claude lints). 5 s grace or 2 s?
+8. **Fitting ball** (11-28, open): he owes why an off-axis cartridge keeps the hole flush; Q's answers (most-changed
+   setting, ranges/steps, plug cost/count, insert cracking). Offer the idea note again if he picks it up.
 
 **Keep replies short.** Put the task in the **final** message, never mid-turn.
 
