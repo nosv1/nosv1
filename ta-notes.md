@@ -107,6 +107,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   private repo (11-28); nothing about it goes in this hub.
 - **Reading** The Three-Body Problem (11-13) along with an archived r/bookclub read-along; links and progress in
   [reading/three-body-problem.md](reading/three-body-problem.md). He wants people, not AI, to share books with.
+- **Stream overlay** ([claude-broadcasts-iracing](https://github.com/nosv1/claude-broadcasts-iracing), 11-29, "just build it", he steers):
+  overlay for his YouTube VR streams (iRacing sim output → StreamXR → OBS, 1080p60; channel Mo v0). Brainstorm + six branding
+  mockups on branch `claude/lucid-lovelace-x9ftwu` (`docs/ideas.md`, `docs/mockups/`); leaning Mo v0 Radio. Own telemetry
+  reader; Soma stays his and may post calls to it later. Nothing built yet.
 - **Sim-racing rig accessories with Seth** (idea 11-22, no repo): came out of Seth's "$1k/week business" question
   after Chris said a dealer-tooling service would drain him. Seth designs and 3D-prints, Chris is the customer.
   Plan: a 30-minute competition check per item, then 10 sales in a month or kill it. Details: sessions/2026-11.md 11-22.
