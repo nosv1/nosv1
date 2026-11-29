@@ -160,6 +160,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    Lint unverified since 11-28 (PSScriptAnalyzer gone; he installs, Claude lints). 5 s grace or 2 s?
 8. **Fitting ball** (11-28, open): he owes why an off-axis cartridge keeps the hole flush; Q's answers (most-changed
    setting, ranges/steps, plug cost/count, insert cracking). Offer the idea note again if he picks it up.
+9. **Winter itch is here (11-29 afternoon log).** He wants a less undesirable money maker. Lot Walk as a product is
+   dropped (GPS). What lights him up: the daily predict-and-check loop (baseball). He doesn't like having to convince people
+   to trust his predictions; a public scored record is the answer offered. Parked: let him raise it again.
 
 **Keep replies short.** Put the task in the **final** message, never mid-turn.
 
