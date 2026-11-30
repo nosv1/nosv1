@@ -126,12 +126,12 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
-- **Garmin Aviation Data Analyst, req 20183 (11-30, open):** his contact is sending a referral apply link the morning
-  of 12-01. Apply through that link only. **Owed by him:** one resume sentence showing his inventory work is a
-  "substantially similar role" (the basic-qual path he has; no aviation degree or pilot rating). He said "I don't know
-  how to answer it." Hint given, not the answer: their job = edit records, check them against source documents, run
-  QA steps, read SQL; name the matching thing he does with dealership inventory data and the tool he built that made
-  it faster or more accurate. He writes it; Claude critiques. Prep: 20 min on ARINC 424 / DO-200A. Log: career/job-digest.md.
+- **Garmin Aviation Data Analyst, req 20183 (open):** resume + cover letter **done 11-29 evening**, in OneDrive as
+  "Chris Seagraves Resume/Cover Letter Nov 2026 Garmin.pdf" (Claude wrote both; his call: "not a skill I want to work on
+  right now"). Apply through the contact's referral link only. Ask: did he apply, did the contact add a note to the
+  recruiter? **Interview prep (his, if called):** Part 107 refresher + KC sectional on SkyVector (KOJC Class D, MCI Class
+  B); one approach plate with his dad; "why an M.S. CS wants this" answer (pitch: aviation family, daily data QA, owns
+  whether the data is right); SQL JOIN basics; say Lot Walk was AI-assisted if asked. Log: sessions/2026-11.md 11-29.
 
 - **Coding standard (11-23):** one copy, [CODING.md](CODING.md), strictest settings, baselines that only shrink,
   in every repo with CI. Soma's tooling is on `player_constants` (his yes, 11-24). **His yes:** add `uv run pytest`
