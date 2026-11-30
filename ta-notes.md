@@ -131,7 +131,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   right now"). **Also (11-29, via his second contact Austin):** Aviation Systems Test Engineer 1 (18464, Austin's top pick)
   and GIS/Cartography Technician 1 (21552), tailored resume + cover letter for each in OneDrive ("... Garmin Test
   Engineer.pdf", "... Garmin GIS.pdf"); ERP Application Analyst (18857) skipped on paper, asked Austin if Oracle reqs are
-  hard. Postings saved in career/garmin-positings/. **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
+  hard. Postings saved in career/garmin-positings/. Also "... Garmin All Three.pdf" (one resume + letter for all three,
+  in case the site keeps one resume per profile). Help desk (Technical Support Specialist 2, 20488): advised skip
+  (support calls + on-call; his 11-17 "exhausts me"), backup way in only. Gap answer (Aug 2024 to Apr 2025) drafted
+  from his words: time off after grad school, learned he wants to own data, not write software for a living. **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
   can to get it"); prep gets priority over other projects until it resolves. Apply through the contact's referral link only. Ask: did he apply, did the contact add a note to the
   recruiter? **Interview prep (his, if called):** Part 107 refresher + KC sectional on SkyVector (KOJC Class D, MCI Class
   B); one KOJC approach plate walked with Claude (his dad isn't available); "why this job" answer (drafted 11-29 from his own words: car-horn story, match
