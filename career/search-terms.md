@@ -65,6 +65,19 @@ His vehicle-inventory automation is direct experience here.
 When he searches, note date, terms, and what came back worth a second look. Months of real
 postings make the winter decision easier than a blank page.
 
+### 2026-11-30 — applied (Garmin, Olathe)
+
+Applied with the "all three" résumé and cover letter. Roles and the pay bands picked on the forms:
+
+- **GIS/Cartography Technician 1:** $27.01–30.00/hr. Basis: Leavenworth County GIS Tech I, about $28.57–37.23/hr
+  (posted 04-2026); Salary.com KC about $31/hr; PayScale KC about $23/hr (outlier).
+- **Aviation Systems Test Engineer 1:** $70–79.9k. Basis: career.com estimate of $72–84k for the Web Apps
+  Test Engineer 1 variant; Indeed Garmin test engineer average about $76k. Garmin posts no pay.
+- **Aviation Data Analyst:** $60–69.9k. Thin evidence: PayScale Garmin Olathe data analyst $37–72k. Some
+  versions of the title are "Aviation *Pilot* Data Analyst"; check whether a pilot certificate is required.
+- Answers: no aviation experience or pilot hours, NA relocation, 5 days onsite. "Why KC": family is here.
+- Next: ask the Garmin contact about Engineer 1 bands and whether anyone's looking at these.
+
 ### 2026-10-10 — first look (Claude, web search; boards like motorsportjobs.com block fetching)
 
 - **Pro race strategy:** mostly F1, UK-based, 3+ years in motorsport (strategy engineer roles).
