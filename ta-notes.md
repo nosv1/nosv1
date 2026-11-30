@@ -131,7 +131,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   right now"). **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
   can to get it"); prep gets priority over other projects until it resolves. Apply through the contact's referral link only. Ask: did he apply, did the contact add a note to the
   recruiter? **Interview prep (his, if called):** Part 107 refresher + KC sectional on SkyVector (KOJC Class D, MCI Class
-  B); one approach plate with his dad; "why an M.S. CS wants this" answer (pitch: aviation family, daily data QA, owns
+  B); one KOJC approach plate walked with Claude (his dad isn't available); "why an M.S. CS wants this" answer (pitch: aviation family, daily data QA, owns
   whether the data is right); SQL JOIN basics; say Lot Walk was AI-assisted if asked. Log: sessions/2026-11.md 11-29.
 
 - **Coding standard (11-23):** one copy, [CODING.md](CODING.md), strictest settings, baselines that only shrink,
