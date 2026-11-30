@@ -128,7 +128,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 - **Garmin Aviation Data Analyst, req 20183 (open):** resume + cover letter **done 11-29 evening**, in OneDrive as
   "Chris Seagraves Resume/Cover Letter Nov 2026 Garmin.pdf" (Claude wrote both; his call: "not a skill I want to work on
-  right now"). **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
+  right now"). **Also (11-29, via his second contact Austin):** Aviation Systems Test Engineer 1 (18464, Austin's top pick)
+  and GIS/Cartography Technician 1 (21552), tailored resume + cover letter for each in OneDrive ("... Garmin Test
+  Engineer.pdf", "... Garmin GIS.pdf"); ERP Application Analyst (18857) skipped on paper, asked Austin if Oracle reqs are
+  hard. Postings saved in career/garmin-positings/. **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
   can to get it"); prep gets priority over other projects until it resolves. Apply through the contact's referral link only. Ask: did he apply, did the contact add a note to the
   recruiter? **Interview prep (his, if called):** Part 107 refresher + KC sectional on SkyVector (KOJC Class D, MCI Class
   B); one KOJC approach plate walked with Claude (his dad isn't available); "why this job" answer (drafted 11-29 from his own words: car-horn story, match
