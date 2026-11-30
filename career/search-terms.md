@@ -76,7 +76,7 @@ Applied with the "all three" résumé and cover letter. Roles and the pay bands 
 - **Aviation Data Analyst:** $60–69.9k. Thin evidence: PayScale Garmin Olathe data analyst $37–72k. Some
   versions of the title are "Aviation *Pilot* Data Analyst"; check whether a pilot certificate is required.
 - Answers: no aviation experience or pilot hours, NA relocation, 5 days onsite. "Why KC": family is here.
-- Reqs 20183, 18464, 21552 (via Austin). Part 107 not mentioned on the form. Next: ask Austin about bands and status.
+- Reqs 20183, 18464, 21552 (via Austin). Form: no aviation experience, 0 hours, no license (correct; Part 107 was a course, no certificate). Next: ask Austin about bands and status.
 
 ### 2026-10-10 — first look (Claude, web search; boards like motorsportjobs.com block fetching)
 
