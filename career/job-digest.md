@@ -83,3 +83,32 @@
   Analyst req 2025-35506 (HTTP 410, closed). Garmin Planner 2 (req 20280) still open, already sent.
 - **Blocked hosts:** jobs.kansashealthsystem.com, careers.cargill.com, jobs.smartrecruiters.com, api.smartrecruiters.com
   (DNS/proxy 403). Cargill Rail Execution Specialist (KC KS, 2 yrs, $64-80k) unchecked as a result.
+
+## 2026-11-30 00:05 UTC (scheduled run)
+
+- **Sent:** 1 verified fit (Garmin Aviation Data Analyst), 1 unverified lead.
+- **Budget used:** 10 of 12 searches, 11 of 15 fetches.
+- **Searches:** KC logistics analyst (ATS hosts); inventory control analyst KC/Lenexa/Olathe 1st shift; transportation /
+  supply chain data analyst KC entry level; Penske Material Control Analyst KC; remote entry-level ops/logistics analyst;
+  Honeywell KCNSC supply chain analyst; CPKC/BNSF/UP KC rail data roles; Overland Park/Lenexa/Olathe analyst on Workday;
+  Sysco Operations Systems Analyst Olathe. Garmin via its careers API (keywords analyst, logistics, inventory; Olathe).
+- **Verified (Garmin careers API + careers.garmin.com/jobs/20183 returns 200, `applyable: true`, 2026-11-30):**
+  - **Garmin, Aviation Data Analyst (Aeronautical Data Analyst), Olathe KS, req 20183**, posted 2026-09-17, updated
+    11-04, full time, on-site, "Core Business Hours"; pay not listed. Edits, validates and QA's aeronautical
+    navigation data in a DO-200A database using in-house tools; reads SQL Server queries. Rolling ("active and ongoing")
+    posting. Basic quals: aviation bachelor's OR private pilot rating OR 1 yr in a substantially similar role; GPA 3.0+;
+    aeronautical charting basics. Desired: TERPS/AIS experience, instrument rating, SQL, GIS. Periodic overtime,
+    holiday and weekend work. Not sent before (search-terms.md 10-10 named an "Aeronautical Data Analyst" only in passing).
+    https://careers.garmin.com/jobs/20183 (apply: https://careers-garmin.icims.com/jobs/20183/login)
+- **Unverified (employer site blocked):**
+  - **Sysco Kansas City, Operations Systems Analyst, Olathe KS**: per a board copy, entry-level, in-office, data analysis
+    and reporting for warehouse and transportation ops (SWMS, SOS, STS systems), $69k+, local candidates only, 1-3 yrs
+    ops-with-systems experience, forklift cert within 3 months. Official page dated 07/09/2026 in search results:
+    https://careers.sysco.com/en/job/olathe/operations-systems-analyst/1105/97584555872
+- **Dropped:** 7. GXO Inventory Specialist 1st shift (warehouse floor role, 500 lb carts, not analyst); GXO Procurement
+  Analyst and Implementation Analyst (carried over: buyer / 2nd shift); Standard Beverage Supply Chain Analyst
+  (iCIMS 410, closed); Penske Material Control Analyst (only 2025 copies); Honeywell KCNSC Supply Chain Project
+  Analyst II (project role, DOE clearance, June copies only); Garmin Process Engineer 2 Reverse Logistics (CAD/test
+  equipment engineering). Garmin Planner 2 (20280) still open, already sent. LDC, CPKC, KU Health leads not rechecked.
+- **Blocked hosts:** careers.sysco.com, sysco-31.betterteam.com, labconco.com (Labconco Materials Analyst, KCMO,
+  unchecked), https-www-boulevard-com-about-join-the-team.careerplug.com (Boulevard Brewing Logistics Analyst, unchecked).
