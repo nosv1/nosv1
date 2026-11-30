@@ -115,3 +115,5 @@
 - **Correction (11-30, in session):** the Garmin Aviation Data Analyst should have been labeled a stretch, not a fit. He
   meets none of its basic quals on paper (aviation degree OR pilot rating OR 1 yr similar role). New rule added to
   job-list-prompt.md: postings whose required quals include a credential he lacks go under "Stretch:", max 2.
+- **Action (11-30, his):** he sent req 20183 to his Garmin contact, who will send a referral apply link the next
+  morning. Apply through that link, not the LinkedIn/board link, so the referral is credited.
