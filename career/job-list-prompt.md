@@ -27,6 +27,7 @@ RULES
 - If a site is blocked by the network (proxy 403), name the host in the final message so it can be allowed.
 - Skip anything already in career/job-digest.md unless it changed.
 - At most 5 verified postings. Zero is a fine answer. Never pad the list.
+- If a posting's basic (required) qualifications include a credential he lacks (a degree in another field, a license or rating, a clearance he doesn't hold), it is not a fit: list it under "Stretch:" with that gap first, at most 2, never counted in the verified total.
 - Never put his name, email or other personal details in a search or request.
 - Garmin: query its job API directly, e.g. `https://careers.garmin.com/api/jobs?keywords=analyst&location=Olathe&limit=100` (JSON; postings link to careers.garmin.com/jobs/<req_id>, apply on careers-garmin.icims.com). Its Workday host returns errors.
 
@@ -39,4 +40,4 @@ LOG
 Append this run to career/job-digest.md: the date (run `date`), searches used, each posting with its link and the date you verified it, unverified leads, blocked hosts, and how many you dropped. Commit only that file to main, authored as `--author="Claude (routine) <noreply@anthropic.com>"`, staging that path explicitly (never git add -A or .). Push. If the push fails, say so.
 
 FINAL MESSAGE (goes to his phone; he may hear it by voice)
-Short. "N new fits this week:" then one line each (title, company, the gap in a few words) and the links. Then "Unverified:" lines if any. If nothing: "No new verified fits this week." If blocked: add "Blocked: <hosts>." No pep talk.
+Short. "N new fits this week:" then one line each (title, company, the gap in a few words) and the links. Then "Stretch:" lines if any (missing credential first). Then "Unverified:" lines if any. If nothing: "No new verified fits this week." If blocked: add "Blocked: <hosts>." No pep talk.
