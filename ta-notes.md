@@ -126,6 +126,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
+- **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
+  résumé + letter (site kept one per profile). Pay bands picked: career/search-terms.md 11-30. Form said no aviation
+  experience / 0 hours; his Part 107 wasn't listed (Claude missed it, hadn't read these notes). Bring it up if called.
+  Still to ask: referral link used? Austin note to recruiter?
 - **Garmin Aviation Data Analyst, req 20183 (open):** resume + cover letter **done 11-29 evening**, in OneDrive as
   "Chris Seagraves Resume/Cover Letter Nov 2026 Garmin.pdf" (Claude wrote both; his call: "not a skill I want to work on
   right now"). **Also (11-29, via his second contact Austin):** Aviation Systems Test Engineer 1 (18464, Austin's top pick)
