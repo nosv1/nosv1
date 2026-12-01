@@ -151,6 +151,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **11-30:** Say button live (keyboard
    dictation; iPhone home-screen app has no speech API), Export compliance columns + DK buyer's-guide rule live.
+   **12-01:** "H22 out of spot" by voice + tap the Undo bar / toast to open the spot, live. He didn't know the NATO
+   alphabet; it's on the Info page now.
    **Next: Siri** (service `say` action + his Shortcut), when he asks; he called it "good for now". 11-19 was a long on-the-lot day
    (~30 changes: battery log + import, Low Batteries, Customer Parking as a list, out-of-spot homes, zoom, list
    groups...). Code on a branch + preview; while he's on the lot, Claude reviews and merges itself (his call).
