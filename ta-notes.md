@@ -136,7 +136,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   Technician 1 (21552, via Austin). Postings in career/garmin-positings/; resumes + letters in OneDrive ("Chris Seagraves
   ... Nov 2026 Garmin[ Test Engineer| GIS| All Three].pdf"; Claude wrote them, his call 11-29). Skipped: ERP Application
   Analyst (18857, Oracle), help desk (20488; support calls + on-call, his 11-17 "exhausts me"; backup way in only).
-  **Now:** wait; answer unknown numbers. Ask: any recruiter contact? Did the referrals go through?
+  Referrals: contacts listed by name on the forms (no links). All three used the "All Three" resume + letter.
+  **Now:** wait; answer unknown numbers; no recruiter contact as of 11-30. Ask about recruiter contact.
   **Interview prep if called** (sheet: claude.ai/artifact/6XihMtH2cdsmSZjXGWUZZr): done 11-29 for Data Analyst (charts,
   KOJC plate, ARINC 424 / DO-200A / AIRAC, SQL JOINs, "why this job", gap answer). **Not yet:** Test Engineer (avionics
   integration and regression-test basics, DO-178C) and GIS (projections, vector vs raster, QGIS basics; be able to explain
