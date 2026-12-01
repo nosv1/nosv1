@@ -150,7 +150,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   to Soma's CI once his TODO stubs are written; raise it when they are. **Remind him on the PC:** each repo needs
   `npm install` / `pip install -r requirements-dev.txt` once before Check works (he'll try to remember).
 
-0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. 11-19 was a long on-the-lot day
+0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **11-30:** Say button live (keyboard
+   dictation; iPhone home-screen app has no speech API), Export compliance columns + DK buyer's-guide rule live.
+   **Next: Siri** (service `say` action + his Shortcut), when he asks; he called it "good for now". 11-19 was a long on-the-lot day
    (~30 changes: battery log + import, Low Batteries, Customer Parking as a list, out-of-spot homes, zoom, list
    groups...). Code on a branch + preview; while he's on the lot, Claude reviews and merges itself (his call).
    Owed: a full code review of 068e2e7..HEAD, rule-5 checks in today's small handlers, remove batteryImport.
