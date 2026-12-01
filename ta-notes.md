@@ -131,19 +131,17 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   experience / 0 hours / no license: correct (Part 107 was a course only, no certificate; confirmed 11-30).
   No referral links existed; he listed both contacts as referrals on the application and told them he applied (11-30).
   Now waiting; next touch is them or Garmin.
-- **Garmin Aviation Data Analyst, req 20183 (open):** resume + cover letter **done 11-29 evening**, in OneDrive as
-  "Chris Seagraves Resume/Cover Letter Nov 2026 Garmin.pdf" (Claude wrote both; his call: "not a skill I want to work on
-  right now"). **Also (11-29, via his second contact Austin):** Aviation Systems Test Engineer 1 (18464, Austin's top pick)
-  and GIS/Cartography Technician 1 (21552), tailored resume + cover letter for each in OneDrive ("... Garmin Test
-  Engineer.pdf", "... Garmin GIS.pdf"); ERP Application Analyst (18857) skipped on paper, asked Austin if Oracle reqs are
-  hard. Postings saved in career/garmin-positings/. Also "... Garmin All Three.pdf" (one resume + letter for all three,
-  in case the site keeps one resume per profile). Help desk (Technical Support Specialist 2, 20488): advised skip
-  (support calls + on-call; his 11-17 "exhausts me"), backup way in only. Gap answer (Aug 2024 to Apr 2025) drafted
-  from his words: time off after grad school, learned he wants to own data, not write software for a living. **He wants this one** (11-29: "I can see myself succeeding in the position... I need to do everything I
-  can to get it"); prep gets priority over other projects until it resolves. Apply through the contact's referral link only. Ask: did he apply, did the contact add a note to the
-  recruiter? **Interview prep (his, if called):** Part 107 refresher + KC sectional on SkyVector (KOJC Class D, MCI Class
-  B); one KOJC approach plate walked with Claude (his dad isn't available); "why this job" answer (drafted 11-29 from his own words: car-horn story, match
-  data to its source, aviation family + Liberation; he said it once); SQL JOIN basics; say Lot Walk was AI-assisted if asked. Log: sessions/2026-11.md 11-29.
+- **Garmin: APPLIED to three roles 11-30** (he wants this; prep has priority until it resolves). Aviation Data Analyst
+  (20183, referral from his first contact), Aviation Systems Test Engineer 1 (18464, Austin's top pick), GIS/Cartography
+  Technician 1 (21552, via Austin). Postings in career/garmin-positings/; resumes + letters in OneDrive ("Chris Seagraves
+  ... Nov 2026 Garmin[ Test Engineer| GIS| All Three].pdf"; Claude wrote them, his call 11-29). Skipped: ERP Application
+  Analyst (18857, Oracle), help desk (20488; support calls + on-call, his 11-17 "exhausts me"; backup way in only).
+  **Now:** wait; answer unknown numbers. Ask: any recruiter contact? Did the referrals go through?
+  **Interview prep if called** (sheet: claude.ai/artifact/6XihMtH2cdsmSZjXGWUZZr): done 11-29 for Data Analyst (charts,
+  KOJC plate, ARINC 424 / DO-200A / AIRAC, SQL JOINs, "why this job", gap answer). **Not yet:** Test Engineer (avionics
+  integration and regression-test basics, DO-178C) and GIS (projections, vector vs raster, QGIS basics; be able to explain
+  Ride Finder's OpenStreetMap pipeline or say it's AI-built). Honest line on Lot Walk / Ride Finder: he designed, AI built.
+  Log: sessions/2026-11.md 11-29.
 
 - **Coding standard (11-23):** one copy, [CODING.md](CODING.md), strictest settings, baselines that only shrink,
   in every repo with CI. Soma's tooling is on `player_constants` (his yes, 11-24). **His yes:** add `uv run pytest`
