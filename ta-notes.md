@@ -119,7 +119,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   Topic open, his call; no idea note yet. State, his owed answer, and questions for Q: sessions/2026-11.md 11-28.
 - **iRacing Main events** (12-01, "just build it"; clone `C:\Users\chris\claudes-iracing-calendar`): tonight/weekend
   races over N minutes from the season schedule PDF, with same-combo practice series. API clients paused by iRacing,
-  so PDF only. Tomorrow tab added. **Not pushed:** his remote reads `nosv1/claudes-iraing-calendar` (not found).
+  so PDF only. Tomorrow tab added. Pushed to [claudes-iracing-calendar](https://github.com/nosv1/claudes-iracing-calendar) 12-01; Pages not set up yet.
   **His call pending:** a special events strip (from pmsoftwaredevs' S4 JSON). State in its `docs/notes.md`.
 - **Earlier work, his own:** [sra-insights](https://github.com/nosv1/sra-insights) (league stats site, last work 05-2026)
   and [sra_data](https://github.com/nosv1/sra_data) (2025, the Neo4j race graph behind it). Now listed in the README.
