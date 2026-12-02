@@ -130,6 +130,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
+- **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
+  better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
   résumé + letter (site kept one per profile). Pay bands picked: career/search-terms.md 11-30. Form said no aviation
   experience / 0 hours / no license: correct (Part 107 was a course only, no certificate; confirmed 11-30).
