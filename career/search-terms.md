@@ -187,3 +187,4 @@ Sources:
   operations seat with data access and room to automate it, where he's the user of what he builds. Not KPI-owner
   roles, not customer-facing ones, not pure dev. His current job already has this; a move has to keep it and pay
   more. Prompt file updated; he pastes the new Target into the app routine.
+- 2026-12-02 (CT, in session): "Anything from Garmin or a recruiter since 11-30?" **His answer:** no word yet.
