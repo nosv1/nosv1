@@ -158,7 +158,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   to Soma's CI once his TODO stubs are written; raise it when they are. **Remind him on the PC:** each repo needs
   `npm install` / `pip install -r requirements-dev.txt` once before Check works (he'll try to remember).
 
-0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-03:** Edit Log, Edit Lot, Update Ready bar, Export Issue Note with dates (@62), Retail Duplicates list live (solver still his); Colors + neighbor rules live 16:16 (@64), next: he repoints Import's two color formulas. **11-30:** Say button live (keyboard
+0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-03:** Edit Log, Edit Lot, Update Ready bar, Export Issue Note with dates (@62), Retail Duplicates list live (solver still his); Colors + neighbor rules live 16:16 (@64); he says Import is good too (not checked). **11-30:** Say button live (keyboard
    dictation; iPhone home-screen app has no speech API), Export compliance columns + DK buyer's-guide rule live.
    **12-01:** "H22 out of spot" by voice + tap the Undo bar / toast to open the spot, live. He didn't know the NATO
    alphabet; it's on the Info page now.
