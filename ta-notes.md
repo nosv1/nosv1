@@ -110,7 +110,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 - **Stream overlay** ([claude-broadcasts-iracing](https://github.com/nosv1/claude-broadcasts-iracing), 11-29, "just build it", he steers):
   overlay for his YouTube VR streams (iRacing sim output → StreamXR → OBS, 1080p60; channel Mo v0). Brainstorm + six branding
   mockups on branch `claude/lucid-lovelace-x9ftwu` (`docs/ideas.md`, `docs/mockups/`); leaning Mo v0 Radio. Own telemetry
-  reader; Soma stays his and may post calls to it later. Nothing built yet.
+  reader; Soma stays his and may post calls to it later. Building since (12-03: its Stream Deck on/off button is in use); state in its notes.
 - **Sim-racing rig accessories with Seth** (idea 11-22, no repo): came out of Seth's "$1k/week business" question
   after Chris said a dealer-tooling service would drain him. Seth designs and 3D-prints, Chris is the customer.
   Plan: a 30-minute competition check per item, then 10 sales in a month or kill it. Details: sessions/2026-11.md 11-22.
@@ -189,6 +189,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    `Close-Rig.cmd`, `Desk-Audio.cmd`, `VR-Audio.cmd`, `AirPods-Audio.cmd` for Stream Deck. Open with him: Discord in/out
    set to Default? Buttons repointed? **AirPods untested** (shared 20 s wait written, not timed; needs them connected).
    Lint unverified since 11-28 (PSScriptAnalyzer gone; he installs, Claude lints). 5 s grace or 2 s?
+   **12-03: Claude edits the Stream Deck for him** (his call, for now). How: close the app (it has to be forced), back up
+   `ProfilesV3` to `~/scripts/streamdeck-backups`, edit the page's `manifest.json` (keys are `column,row`
+   from the top left), reopen with `--runinbk`. Check OBS and games first. `Start-DCS.ps1` + `DCS-Flat.cmd` / `DCS-VR.cmd`
+   are new. **DCS VR button untested**; Liberation as admin is his word only.
 8. **Fitting ball** (11-28, open): he owes why an off-axis cartridge keeps the hole flush; Q's answers (most-changed
    setting, ranges/steps, plug cost/count, insert cracking). Offer the idea note again if he picks it up.
 9. **Winter itch is here (11-29 afternoon log).** He wants a less undesirable money maker. Lot Walk as a product is
