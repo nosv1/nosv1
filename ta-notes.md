@@ -143,7 +143,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   ... Nov 2026 Garmin[ Test Engineer| GIS| All Three].pdf"; Claude wrote them, his call 11-29). Skipped: ERP Application
   Analyst (18857, Oracle), help desk (20488; support calls + on-call, his 11-17 "exhausts me"; backup way in only).
   Referrals: contacts listed by name on the forms (no links). All three used the "All Three" resume + letter.
-  **Now:** wait; answer unknown numbers; no recruiter contact as of 12-02 (asked in session).
+  **12-03: not selected for Test Engineer 1 (18464).** Data Analyst and GIS: he's reported nothing; ask.
   **Test Engineer prep (12-02):** sheet claude.ai/artifact/3bP3N7EPfLoBnBbkPWjCWH; drills 1–7 done, resume block not
   drilled; **his to fill:** the MIDE answer (one tool, what it simulated, who used it). Log: sessions/2026-12.md 12-02.
   **Next prep: GIS** (projections, vector vs raster, QGIS basics, Ride Finder's OSM pipeline).
