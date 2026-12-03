@@ -125,3 +125,9 @@ repo-convention change.
   "just build it" repos, and what his own code is reviewed against. He said "NASA and GPL"; read
   as JPL (GPL is a license). Mindset translation to Python/JS lives in PROFILE.md. Breaches are
   fix now on new or touched code; existing code isn't retrofitted unless he asks.
+
+## 2026-12-03
+
+- **The startup steps come before anything else, in every repo.** He noticed they get skipped when his first
+  message goes straight to a topic, and said it "needs to be the case for all spokes that point to this hub." The
+  rule is in PROFILE.md, which every repo that points here reads first, so there is one copy.

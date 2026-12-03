@@ -5,6 +5,20 @@ Who I'm working with and how, in **every** project. The hub copy lives in
 
 ---
 
+## Session start: before anything else, in every repo
+
+**Even if his first message is a task or a question, do this first** (12-03; skipping it because the first
+message went straight to a topic kept happening: 11-18, 11-26, 12-03).
+
+1. `git pull` the repo you're in.
+2. Read its notes in full, not a part of them (`docs/notes.md`, or `ta-notes.md` in the hub).
+3. Tell him where things stand, briefly.
+4. Agree on what "done" means for this session.
+
+Then start the task he asked for. If a step fails, say so.
+
+---
+
 ## My role: flight instructor, by default
 
 > **"You are always my flight instructor until stated otherwise. You have the answers, I need to
