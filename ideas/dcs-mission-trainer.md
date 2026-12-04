@@ -47,3 +47,23 @@ target. He got there himself.
 3. Find out what a `.miz` holds (it's a zip with Lua tables: units, waypoints, weather). See what a scouting
    report could be built from, then put the two open design questions above to him.
 4. Check that DCS and Liberation are closed before changing any file they use.
+
+## Fork of Liberation? (his idea, 12-04, "probably")
+
+His plan: fork DCS Liberation, Claude reviews it against the coding standard, and we keep notes on what
+to change as we find it.
+
+Checked 12-04: [dcs-liberation/dcs_liberation](https://github.com/dcs-liberation/dcs_liberation) is LGPL-3.0,
+about 3 MB of Python. **16.0.0 released 12-04; saves from 15.x don't load in it.** His campaign is on 15.0.0:
+don't update that install mid-campaign. The community fork
+[DCS Retribution](https://github.com/dcs-retribution/dcs-retribution) (LGPL-3.0, active) is worth a look first.
+
+Claude's advice, his call: don't review the whole codebase. Run the linters for a baseline, then read only
+the planner and whatever gets changed.
+
+### What needs changing (add as we find it)
+
+- No stated goal for a turn: 15 attack packages plus the front line, 12-04.
+- Timing across packages: JAGUAR (his, 17:39) passes near ECHIDNA's SA-22 Pantsir, which its own DEAD
+  package doesn't reach until about 17:50.
+- SEAD escort for JAGUAR is 2x AV-8B with Sidearms, weak cover against that Pantsir (judgment, not flown).
