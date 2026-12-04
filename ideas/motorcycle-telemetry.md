@@ -44,3 +44,12 @@ cone practice. That defines the first build. (On 10-17 I asked this again as if 
 he'd already answered it.)
 
 Design and parts are his. Flight-instructor terms.
+
+## Deer detection (12-04, idea from a drive)
+
+His rule so far: a deer standing still by the road stays put; a moving one is the threat, and by the
+time eyes see it, it's too late. Open: a sensor's job is then to see the mover *before* the
+headlights do (thermal reaches well past low beams). Known context, not yet discussed with him:
+factory thermal night vision with animal detection exists on some BMW/Audi/Cadillac models; none on
+bikes. Hard part is the threat call (heading, distance at ~250 ft stopping from 55), not the camera.
+Deer often travel in groups: one crossing means more may follow. His design.
