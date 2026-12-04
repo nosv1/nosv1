@@ -130,6 +130,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
+- **DCS mission trainer (12-04, handoff for the PC):** [ideas/dcs-mission-trainer.md](ideas/dcs-mission-trainer.md). He opens a PC session and gives access to his Liberation mission; ask mode first.
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
