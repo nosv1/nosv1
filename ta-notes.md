@@ -130,7 +130,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
-- **DCS mission trainer (12-04, handoff for the PC):** [ideas/dcs-mission-trainer.md](ideas/dcs-mission-trainer.md). He opens a PC session and gives access to his Liberation mission; ask mode first.
+- **DCS Mission Trainer (12-04, "just build it", built):** local repo `C:\Users\chris\dcs-mission-trainer` (no remote);
+  app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start + Landing. **Not flown in DCS
+  yet: his test first.** Ingress/egress waits on his look-alike call. State in its `docs/notes.md`;
+  [idea](ideas/dcs-mission-trainer.md).
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"

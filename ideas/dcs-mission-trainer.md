@@ -1,5 +1,8 @@
 # DCS mission trainer (idea, 12-04)
 
+**Built 12-04 on the PC ("just build it"):** local repo `C:\Users\chris\dcs-mission-trainer`. Its `docs/notes.md`
+holds the state and the open calls; this file keeps the original idea and his design.
+
 Started on a phone chat 12-04; **handoff for a PC session**, where he'll give Claude access to his current
 Liberation mission. Log: [ta-notes/sessions/2026-12.md](../ta-notes/sessions/2026-12.md) 12-04.
 
