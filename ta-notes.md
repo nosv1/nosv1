@@ -136,7 +136,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start, Ingress-egress (pick threat
   types, shuffle, or one per type: his calls) + Landing. **Not flown in DCS yet: his test first.** Lead vs #2 open
   (AIEN is ground AI, not air). State in its `docs/notes.md`;
-  [idea](ideas/dcs-mission-trainer.md).
+  [idea](ideas/dcs-mission-trainer.md). **Weapon checklist text = Sonnet only** (12-04: Opus hit the "general harm"
+  filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution.
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
