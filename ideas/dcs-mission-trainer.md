@@ -54,8 +54,8 @@ His plan: fork DCS Liberation, Claude reviews it against the coding standard, an
 to change as we find it.
 
 Checked 12-04: [dcs-liberation/dcs_liberation](https://github.com/dcs-liberation/dcs_liberation) is LGPL-3.0,
-about 3 MB of Python. **16.0.0 released 12-04; saves from 15.x don't load in it.** His campaign is on 15.0.0:
-don't update that install mid-campaign. The community fork
+about 3 MB of Python. **16.0.0 released 12-04; saves from 15.x don't load in it.** His campaign hadn't really
+started (his words, 12-04), so switching version or fork costs nothing now. The community fork
 [DCS Retribution](https://github.com/dcs-retribution/dcs-retribution) (LGPL-3.0, active) is worth a look first.
 
 Claude's advice, his call: don't review the whole codebase. Run the linters for a baseline, then read only
