@@ -57,7 +57,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   **Hub pointer verified both ways 10-10:** Windows Claude Code and a phone/cloud session both fetched
   PROFILE.md by raw URL.
 - **E-ink temp/humidity PCB** with his brother Seth (10-11, [notes](ideas/eink-sensor-pcb.md)): first
-  PCB, KiCad, PCBWay assembles. Schematic done (ERC 0/0), footprints part-way. Not in a repo yet.
+  PCB, KiCad, PCBWay assembles. Schematic done (ERC 0/0), footprints part-way. Not in a repo yet. **12-04, his words: "no interest to me", it was Seth's idea.** Don't raise; follow Seth's lead.
 - **SpellIt!** ([claude-spells](https://github.com/nosv1/claude-spells), started 11-02): a spelling app
   for the family's 2nd and 6th graders (and him), live at `nosv1.github.io/claude-spells`. **His call:
   "just build it"**, so Claude writes the code (a family tool, not a skill project), and since 11-05
@@ -173,10 +173,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    Open sessions in otto-the-robot. Retry the Fuel depot download first. Design stays his.
 2. **iracing-soma**: flags, then the 60.9 s / 7.4 s outlier calls. Ask for his own approaches
    first. Follow the repo's `docs/notes.md`; open sessions in that repo, not here.
-3. **E-ink PCB**: pick a display-only module (DFR0676 is a whole ESP32 board, so it's the
+3. **E-ink PCB** (12-04: Seth's interest, not his; only if Seth or he raises it): pick a display-only module (DFR0676 is a whole ESP32 board, so it's the
    firmware prototype instead), then footprints for J1–J3/SW1–2, then the PCB editor. Offer a repo
    for the KiCad project (scaffolding is mine to do).
-4. **afterwatch**: open sessions in [claudes-afterwatch](https://github.com/nosv1/claudes-afterwatch) and
+4. **afterwatch** (12-04, his read: stalled on Gemini having no workable free tier, not on tokens): open sessions in [claudes-afterwatch](https://github.com/nosv1/claudes-afterwatch) and
    follow its `docs/notes.md` handoff (Gemini key from a PC, then the 3-video test). "Just build it."
 5. **Power of 10 recall (11-18):** open with a 60-second quiz, rules out of order. Carry over: he explains why the GC
    doesn't stop unbounded growth; round 2 in the 11-18 log. He thinks iracing-soma breaks rule 3; if he wants,
