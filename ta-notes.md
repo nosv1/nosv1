@@ -131,8 +131,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 ## Next session
 
 - **DCS Mission Trainer (12-04, "just build it", built):** local repo `C:\Users\chris\dcs-mission-trainer` (no remote);
-  app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start + Landing. **Not flown in DCS
-  yet: his test first.** Ingress/egress waits on his look-alike call. State in its `docs/notes.md`;
+  app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start, Ingress-egress (pick threat
+  types, shuffle, or one per type: his calls) + Landing. **Not flown in DCS yet: his test first.** Lead vs #2 open
+  (AIEN is ground AI, not air). State in its `docs/notes.md`;
   [idea](ideas/dcs-mission-trainer.md).
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
