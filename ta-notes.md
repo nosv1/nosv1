@@ -130,6 +130,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
+- **DCS (12-04 evening):** he moved to **DCS Retribution 1.5.0** (installed in Downloads); trainer follows it and now
+  has HARM + Maverick checklists and instructor. Handoff at the top of the trainer's `docs/notes.md`.
 - **DCS Mission Trainer (12-04, "just build it", built):** local repo `C:\Users\chris\dcs-mission-trainer` (no remote);
   app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start, Ingress-egress (pick threat
   types, shuffle, or one per type: his calls) + Landing. **Not flown in DCS yet: his test first.** Lead vs #2 open
