@@ -142,7 +142,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   [idea](ideas/dcs-mission-trainer.md). **Weapon checklist text = Sonnet only** (12-04: Opus hit the "general harm"
   filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution. **12-04 23:55:** turn's
   radar list in its brief.md; **HARM codes done (Sonnet, 12-04 23:59):** all near-route radars are in default tables. His call open:
-  print the code on the HARM page for a radar in no table.
+  print the code on the HARM page for a radar in no table. **12-05 00:02: his yes, built**, plus longer threat reach (higher of
+  memory and Gemini); exe rebuilt; not flown.
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
