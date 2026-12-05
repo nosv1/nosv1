@@ -135,7 +135,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 - **DCS Mission Trainer (12-04, "just build it", built):** private repo
   [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:\Users\chris\claudes-dcs-mission-trainer`;
   app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start, Ingress-egress (pick threat
-  types, shuffle, or one per type: his calls) + Landing. **Not flown in DCS yet: his test first.** Lead vs #2 open
+  types, shuffle, or one per type: his calls) + Landing. **First flown 12-04 night** (cold start + "2 Ingress"). Open:
+  SA-8 ceiling in the brief may be wrong (shot at 21k after an "8"; fix now if confirmed), voice was silent (fix built,
+  unheard; exe to rebuild), live-update app proposed. All in its `docs/notes.md`. Lead vs #2 open
   (AIEN is ground AI, not air). State in its `docs/notes.md`;
   [idea](ideas/dcs-mission-trainer.md). **Weapon checklist text = Sonnet only** (12-04: Opus hit the "general harm"
   filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution.

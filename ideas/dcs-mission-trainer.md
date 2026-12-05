@@ -67,3 +67,8 @@ the planner and whatever gets changed.
 - Timing across packages: JAGUAR (his, 17:39) passes near ECHIDNA's SA-22 Pantsir, which its own DEAD
   package doesn't reach until about 17:50.
 - SEAD escort for JAGUAR is 2x AV-8B with Sidearms, weak cover against that Pantsir (judgment, not flown).
+- **Threat-aware routing, both sides (his, 12-04 Retribution turn HORSE):** "if there are known SAM sites and
+  capabilities, then the route planner should know to avoid those ranges, full stop." Ingress went past
+  BETTONG's SA-6; egress from the oil platforms ran straight back through LIGHTFOOT and BUNNY's SA-11s. The
+  target sat inside SA-11 cover, so entering was unavoidable; the egress path was not. Not checked yet: what
+  Retribution's planner already does about threat zones. "Project for another day."
