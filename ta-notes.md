@@ -140,7 +140,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   unheard; exe to rebuild), live-update app proposed. All in its `docs/notes.md`. Lead vs #2 open
   (AIEN is ground AI, not air). State in its `docs/notes.md`;
   [idea](ideas/dcs-mission-trainer.md). **Weapon checklist text = Sonnet only** (12-04: Opus hit the "general harm"
-  filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution.
+  filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution. **12-04 23:55:** turn's
+  radar list in its brief.md; HARM codes still for a Sonnet session; his call open on codes on the HARM kneeboard page.
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
