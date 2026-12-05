@@ -48,6 +48,12 @@ target. He got there himself.
    report could be built from, then put the two open design questions above to him.
 4. Check that DCS and Liberation are closed before changing any file they use.
 
+## PRIORITY: threat-aware routing (12-05 00:17)
+
+His words: "it's got to be a priority to fix the route planning, otherwise we're getting shot down for stupid
+reasons." Detail under "What needs changing" below. First step: read what Retribution 1.5.0's planner already does
+with threat zones, before proposing a change. Ask the mode and his design first. Never touch his campaign save.
+
 ## Fork of Liberation? (his idea, 12-04, "probably")
 
 His plan: fork DCS Liberation, Claude reviews it against the coding standard, and we keep notes on what

@@ -130,20 +130,12 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
-- **DCS (12-04 evening):** he moved to **DCS Retribution 1.5.0** (installed in Downloads); trainer follows it and now
-  has HARM + Maverick checklists and instructor. Handoff at the top of the trainer's `docs/notes.md`.
-- **DCS Mission Trainer (12-04, "just build it", built):** private repo
-  [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:\Users\chris\claudes-dcs-mission-trainer`;
-  app + exe + Stream Deck key (DCS profile 4,1). Report, map, kneeboard, trainers Cold start, Ingress-egress (pick threat
-  types, shuffle, or one per type: his calls) + Landing. **First flown 12-04 night** (cold start + "2 Ingress"). Open:
-  SA-8 ceiling in the brief may be wrong (shot at 21k after an "8"; fix now if confirmed), voice was silent (fix built,
-  unheard; exe to rebuild), live-update app proposed. All in its `docs/notes.md`. Lead vs #2 open
-  (AIEN is ground AI, not air). State in its `docs/notes.md`;
-  [idea](ideas/dcs-mission-trainer.md). **Weapon checklist text = Sonnet only** (12-04: Opus hit the "general harm"
-  filter on the JSOW kneeboard; rule in its CLAUDE.md). He flies the F-16C, now on DCS Retribution. **12-04 23:55:** turn's
-  radar list in its brief.md; **HARM codes done (Sonnet, 12-04 23:59):** all near-route radars are in default tables. His call open:
-  print the code on the HARM page for a radar in no table. **12-05 00:02: his yes, built**, plus longer threat reach (higher of
-  memory and Gemini); exe rebuilt; not flown.
+- **DCS, updated 12-05 00:17. Priority (his): fix Retribution's route planning** ("shot down for stupid reasons";
+  [idea](ideas/dcs-mission-trainer.md)). Training flight planned 12-05; his maybe: spawn the escorted flight for TOT and pace.
+- **DCS Mission Trainer** ("just build it", he designs): private
+  [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:/Users/chris/claudes-dcs-mission-trainer`;
+  app, exe, Stream Deck key (DCS profile 4,1). First flown 12-04. He flies the F-16C on **DCS Retribution 1.5.0**.
+  Concerns and next checks: top of its `docs/notes.md`. **Weapon checklist text = Sonnet only** (rule in its CLAUDE.md).
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
