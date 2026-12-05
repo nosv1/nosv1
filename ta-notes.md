@@ -26,7 +26,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Where things stand
 
-**Updated 2026-11-26 17:40 CST** from every repo's own notes (last full pass 10-26 19:00 CDT; PCB untouched since 10-11). Hub moved here from
+**Updated 2026-11-26 17:40 CST** (Next session: 12-05 17:27) from every repo's own notes (last full pass 10-26 19:00 CDT; PCB untouched since 10-11). Hub moved here from
 [12_months](https://github.com/nosv1/12_months) on 10-10, history included.
 
 - **The robotics curriculum is no longer the path** (decisions.md 10-10). The syllabus stays as a
@@ -130,8 +130,12 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
-- **DCS, updated 12-05 00:17. Priority (his): fix Retribution's route planning** ("shot down for stupid reasons";
-  [idea](ideas/dcs-mission-trainer.md)). Training flight planned 12-05; his maybe: spawn the escorted flight for TOT and pace.
+- **DCS, updated 12-05 17:27: his own threat-aware route planner, instructor mode** (he writes it; Claude does data and
+  visuals). His design so far, open questions (route search, SEAD, paused) and what's built (`python -m trainer planner`,
+  page claude.ai/artifact/1ZmUs1htV8c279qoeZC1yG): top of the trainer's `docs/notes.md`. Ask his approach first.
+  Offered, his go needed: DCS's own terrain via a sampler mission (`land.getHeight`, `land.isVisible` as an answer key).
+- **Ride Finder (12-05):** sweeper rule at 40% live; handoff in its new `docs/notes.md` (wrong-way turns need one real
+  case; bends-per-mile is his idea to define; stitching parked on a branch).
 - **DCS Mission Trainer** ("just build it", he designs): private
   [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:/Users/chris/claudes-dcs-mission-trainer`;
   app, exe, Stream Deck key (DCS profile 4,1). First flown 12-04. He flies the F-16C on **DCS Retribution 1.5.0**.
