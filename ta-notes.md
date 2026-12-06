@@ -130,11 +130,16 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Next session
 
-- **DCS, updated 12-05 17:27: his own threat-aware route planner, instructor mode** (he writes it; Claude does data and
-  visuals). His design so far, open questions (route search, SEAD, paused) and what's built (`python -m trainer planner`,
-  page claude.ai/artifact/1ZmUs1htV8c279qoeZC1yG): top of the trainer's `docs/notes.md`. Ask his approach first.
-  Offered, his go needed: DCS's own terrain via a sampler mission (`land.getHeight`, `land.isVisible` as an answer key).
-- **Ride Finder (12-05):** sweeper rule at 40% live; handoff in its new `docs/notes.md` (wrong-way turns need one real
+- **DCS, updated 12-05 23:36: his own threat-aware route planner, instructor mode** (he writes it; Claude does data and
+  visuals). Design and open questions (route search, SEAD): the trainer's `docs/notes.md`. Ask his approach first.
+  **Terrain sampler:** the mission is built (`python -m trainer sampler`); the Lua script is **his** to write (paused 12-05;
+  logic given: cell formula, `land.getHeight`, `env.info` rows, `timer.scheduleFunction` batches). The log reader is mine, after his first lines.
+  **Built 12-05 night (just build it):** the escorted B-1s fly their plan in the ingress trainer; a "5 Refuel" trainer
+  (Retribution's turns have no tanker airborne). His loadout is now 4 HARMs + centerline tank (no ALQ-184). Tacview 23:06:
+  SA-11 BUNNY got him at 38k after a climb inside its ring. **Open, his call:** SAM sites as extra steerpoints in the trainers.
+  **Weapon procedure text is blocked on Opus and Sonnet both** (a Sonnet agent stopped 12-05 on the HARM page; he also tried
+  himself); don't route around it, point him to the manual / Chuck's Guides.
+- **Ride Finder (12-05):** sweeper rule at 40% live, CI green at 17:30 (morning reds were the version slip, fixed); handoff in its new `docs/notes.md` (wrong-way turns need one real
   case; bends-per-mile is his idea to define; stitching parked on a branch).
 - **DCS Mission Trainer** ("just build it", he designs): private
   [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:/Users/chris/claudes-dcs-mission-trainer`;
