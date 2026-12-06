@@ -139,7 +139,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   env.info cuts lines at 4095 chars, so rows are split into 600-cell lines `SAMPLER <row> <first_col> ...`). **Compared with the planner's open-data heights**
   (scratchpad script, not in the repo): cols < 2000 agree well (land cells: abs median 17 m, 85% within 50 m, planner +9 m on average); the east band (cols 2000+,
   y > ~885 km) has 27k cells off by > 500 m, DCS often a flat 1787 (looks like DCS's terrain edge; unverified). **Next:** decide which source the planner trusts
-  (DCS = what he flies), build the `--dcs-heights` reader (mine), check the east edge on the map. Player-position probe still open.
+  (DCS = what he flies), build the `--dcs-heights` reader (mine), check the east edge on the map. **His call 12-06 10:30: use DCS heights in the planner, and maybe sample the whole map; paused for a fresh session.** My proposed plan (his go needed): (1) coarse pass, ~2 km cells over a generous box, to find the map edge (DCS returns a flat 1787 past it); (2) one full run at 250 m (~16M cells, ~70 MB log, if the map is ~1,000 km square, an assumed size) cached to a file; (3) I build the log reader and the planner lookup. Player-position probe still open.
   **Weapon procedure text is blocked on Opus and Sonnet both** (a Sonnet agent stopped 12-05 on the HARM page; he also tried
   himself); don't route around it, point him to the manual / Chuck's Guides.
 - **Ride Finder (12-05):** sweeper rule at 40% live, CI green at 17:30 (morning reds were the version slip, fixed); handoff in its new `docs/notes.md` (wrong-way turns need one real
