@@ -52,6 +52,7 @@ into measurements.
 | 12-06 | Learn the Lua toolkit well enough to start the sampler (no Lua before) | read | — | ~20 min | open: he was at his first loop in ~25 min, a working DCS run by ~1 h | — | Instructor mode; stopped at 10:06 for a race, rest written by Claude at his word. |
 | 12-06 | Position drill: double loop printing each cell's world position | code-new | — | ~10 min | open: ~40 min with two bugs (origin offset, `grid.rows[r]`) | ~4x | Includes learning the harness and `luae.exe`. Actuals approximate (no timestamps kept). |
 | 12-06 | Terrain sampler full run: first to last `SAMPLER` row in dcs.log (842 x 2155 grid) | run | — | under 1 min, likely 15–40 s; >5 min = a problem | 21.8 s start to done (16:28:10.9 → 16:28:32.6, includes the paused-briefing wait); first-to-last row 8.4 s on the 12-06 first run | in range |  Fixed delays alone ≈ 8.5 s; the rest depends on per-call cost of `land.getHeight`, unmeasured. |
+| 12-06 | Terrain sampler 500 m whole-map run (1531 x 2221 = 3.4 M cells) | run | — | about 40 s (scaled from 21.8 s for 1.8 M cells, ≈ 1 s start delay) | 67 s (19:47:03 → 19:48:10 UTC); the coarse 1 M-cell run took 89 s | **under** (actual ≈ 1.7× the estimate): cost per cell is not constant, the larger runs were slower per cell | Fixed delays: 1531 rows / 5 per chunk x 0.05 s ≈ 15 s, the rest is `land.getHeight` calls; I scaled by cells only. |
 
 ## Working hypothesis — his, 2026-09-22
 
