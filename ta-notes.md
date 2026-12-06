@@ -132,8 +132,12 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 - **DCS, updated 12-05 23:36: his own threat-aware route planner, instructor mode** (he writes it; Claude does data and
   visuals). Design and open questions (route search, SEAD): the trainer's `docs/notes.md`. Ask his approach first.
-  **Terrain sampler:** the mission is built (`python -m trainer sampler`); the Lua script is **his** to write (paused 12-05;
-  logic given: cell formula, `land.getHeight`, `env.info` rows, `timer.scheduleFunction` batches). The log reader is mine, after his first lines.
+  **Terrain sampler (12-06):** he learned Lua from zero in ~1 h (instructor mode) and wrote the loop, position formula, contract checks
+  and row lines himself; real heights came back from DCS (grid 842 x 2155 = 1.81 M cells; `loadfile` works in the sandbox). Then, out of time
+  and not interested in the crash-safety part, **he told me to write the rest** (batching on `timer.scheduleFunction`, 5 rows / 0.05 s; clean grid check;
+  whole-metre heights): `sampler/sampler.lua` + `tools/run_sampler.lua` harness, **both uncommitted in the trainer repo, not yet run in DCS**.
+  Next: run the full mission (log will be ~8 MB; mission clock must be running), then **I build the `--dcs-heights` log reader** and compare with
+  the planner's open-data heights. Still open: the player-position check (`world.getPlayer()` is nil until he spawns; needs a retry on the timer).
   **Built 12-05 night (just build it):** the escorted B-1s fly their plan in the ingress trainer; a "5 Refuel" trainer
   (Retribution's turns have no tanker airborne). His loadout is now 4 HARMs + centerline tank (no ALQ-184). Tacview 23:06:
   SA-11 BUNNY got him at 38k after a climb inside its ring. **Open, his call:** SAM sites as extra steerpoints in the trainers.

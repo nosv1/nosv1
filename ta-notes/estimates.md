@@ -49,6 +49,8 @@ into measurements.
 | 09-30 | Rolling "what's left of week 5" at checkpoints: 08:53 → 1.5–3 h; 10:31 → 1–1.5 h; 11:32 → 30–45 min | code-new | — | see task | 2.35 h from 09:15 to 11:36 without finishing | — | The 10:31 number didn't hold: the `Robot` detour (map of different types, then `optional` copy semantics) took the hour. Remainder is `string_view` + `optional`, both now proposed as short drills, not app features. |
 | 10-01 | `string_view` in the getter → decided and tests green | code-new | — | 30–45 min (incl. drill decision) | ~17 min (16:21–16:38, after ~10 min of motivation talk) | ~0.5x | Reading/prediction work, not design. Ended in a revert, so nothing to commit. Drill proposal never answered. |
 | 12-02 | Garmin Test Engineer prep sheet worked through (four blocks: job + testing, avionics, stories, resume) | read | — | 2.5 h (40/40/40/30 min, on the sheet) | dropped 12-03 (role rejected); session 06:41–08:29 incl. building the sheet, drill time not stamped | — | Written into the sheet's plan, not said aloud. He stopped tired ("draggin on now"). |
+| 12-06 | Learn the Lua toolkit well enough to start the sampler (no Lua before) | read | — | ~20 min | open: he was at his first loop in ~25 min, a working DCS run by ~1 h | — | Instructor mode; stopped at 10:06 for a race, rest written by Claude at his word. |
+| 12-06 | Position drill: double loop printing each cell's world position | code-new | — | ~10 min | open: ~40 min with two bugs (origin offset, `grid.rows[r]`) | ~4x | Includes learning the harness and `luae.exe`. Actuals approximate (no timestamps kept). |
 
 ## Working hypothesis — his, 2026-09-22
 
