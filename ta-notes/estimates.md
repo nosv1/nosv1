@@ -51,6 +51,7 @@ into measurements.
 | 12-02 | Garmin Test Engineer prep sheet worked through (four blocks: job + testing, avionics, stories, resume) | read | — | 2.5 h (40/40/40/30 min, on the sheet) | dropped 12-03 (role rejected); session 06:41–08:29 incl. building the sheet, drill time not stamped | — | Written into the sheet's plan, not said aloud. He stopped tired ("draggin on now"). |
 | 12-06 | Learn the Lua toolkit well enough to start the sampler (no Lua before) | read | — | ~20 min | open: he was at his first loop in ~25 min, a working DCS run by ~1 h | — | Instructor mode; stopped at 10:06 for a race, rest written by Claude at his word. |
 | 12-06 | Position drill: double loop printing each cell's world position | code-new | — | ~10 min | open: ~40 min with two bugs (origin offset, `grid.rows[r]`) | ~4x | Includes learning the harness and `luae.exe`. Actuals approximate (no timestamps kept). |
+| 12-06 | Terrain sampler full run: first to last `SAMPLER` row in dcs.log (842 x 2155 grid) | run | — | under 1 min, likely 15–40 s; >5 min = a problem | open | — | Fixed delays alone ≈ 8.5 s; the rest depends on per-call cost of `land.getHeight`, unmeasured. |
 
 ## Working hypothesis — his, 2026-09-22
 
