@@ -135,12 +135,11 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   **Terrain sampler (12-06):** he learned Lua from zero in ~1 h (instructor mode) and wrote the loop, position formula, contract checks
   and row lines himself; real heights came back from DCS (grid 842 x 2155 = 1.81 M cells; `loadfile` works in the sandbox). Then, out of time
   and not interested in the crash-safety part, **he told me to write the rest** (batching on `timer.scheduleFunction`, 5 rows / 0.05 s; clean grid check;
-  whole-metre heights): `sampler/sampler.lua` + `tools/run_sampler.lua` harness, **both uncommitted in the trainer repo, not yet run in DCS**.
-  Next: run the full mission (log will be ~8 MB; mission clock must be running), then **I build the `--dcs-heights` log reader** and compare with
-  the planner's open-data heights. Still open: the player-position check (`world.getPlayer()` is nil until he spawns; needs a retry on the timer).
-  **Built 12-05 night (just build it):** the escorted B-1s fly their plan in the ingress trainer; a "5 Refuel" trainer
-  (Retribution's turns have no tanker airborne). His loadout is now 4 HARMs + centerline tank (no ALQ-184). Tacview 23:06:
-  SA-11 BUNNY got him at 38k after a climb inside its ring. **Open, his call:** SAM sites as extra steerpoints in the trainers.
+  whole-metre heights): `sampler/sampler.lua` + `tools/run_sampler.lua` harness, committed and pushed (dd9fd74). **Full run done 12-06 16:28** (all 1,814,510 cells, 21.8 s;
+  env.info cuts lines at 4095 chars, so rows are split into 600-cell lines `SAMPLER <row> <first_col> ...`). **Compared with the planner's open-data heights**
+  (scratchpad script, not in the repo): cols < 2000 agree well (land cells: abs median 17 m, 85% within 50 m, planner +9 m on average); the east band (cols 2000+,
+  y > ~885 km) has 27k cells off by > 500 m, DCS often a flat 1787 (looks like DCS's terrain edge; unverified). **Next:** decide which source the planner trusts
+  (DCS = what he flies), build the `--dcs-heights` reader (mine), check the east edge on the map. Player-position probe still open.
   **Weapon procedure text is blocked on Opus and Sonnet both** (a Sonnet agent stopped 12-05 on the HARM page; he also tried
   himself); don't route around it, point him to the manual / Chuck's Guides.
 - **Ride Finder (12-05):** sweeper rule at 40% live, CI green at 17:30 (morning reds were the version slip, fixed); handoff in its new `docs/notes.md` (wrong-way turns need one real
