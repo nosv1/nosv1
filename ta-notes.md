@@ -189,7 +189,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    **Resume with:** Lot Walk's Export tab, **designed 11-19 16:02 with his calls** (migration.md Step 6: service writes it; grid columns + 4 combo columns drop; Lot Walk must compute To Retail before cutover). **CUT OVER 11-19 ~18:05**: Inventory_Extra computes in Import, verified. Also built 11-19: Export tab, Issues in Lot Walk, combo flags (☝️🧓2️⃣📦) in Lot Walk, full-VIN paste. Left: migration.md bottom (cleanup, Lookups refresh, manifest idea). Duplicate Rodeo = his swap-solver piece (instructor mode). **Next:** Audit New/Used tables + 3 Used views in Import (docs/used-audit-formulas.md); rule 6 preview click-through; rule 9 call; then Lot Walk views (Counts, No Spot, DT Options). Handoff: claudes-lot `docs/migration.md`. Claude has a paired read-only device (token in `~/.lot-walk`, never printed).
 1. **Otto**: HW1 in the repo's `docs/roadmap.md`. Give the real assignment, no warm-ups (10-17).
    Open sessions in otto-the-robot. Retry the Fuel depot download first. Design stays his.
-2. **iracing-soma**: flags, then the 60.9 s / 7.4 s outlier calls. Ask for his own approaches
+2. **iracing-soma: PARKED 12-06** (a friend he races with is building an AI race strategy engineer; wait to see
+   what it covers, then decide what's built and by whom). Decided 12-06: TTS Piper → Kokoro, not done yet; bench +
+   numbers in the repo's notes. Before the park: flags, then the 60.9 s / 7.4 s outlier calls. Ask for his own approaches
    first. Follow the repo's `docs/notes.md`; open sessions in that repo, not here.
 3. **E-ink PCB** (12-04: Seth's interest, not his; only if Seth or he raises it): pick a display-only module (DFR0676 is a whole ESP32 board, so it's the
    firmware prototype instead), then footprints for J1–J3/SW1–2, then the PCB editor. Offer a repo
