@@ -117,3 +117,14 @@
   job-list-prompt.md: postings whose required quals include a credential he lacks go under "Stretch:", max 2.
 - **Action (11-30, his):** he sent req 20183 to his Garmin contact, who will send a referral apply link the next
   morning. Apply through that link, not the LinkedIn/board link, so the referral is credited.
+
+## 2026-12-07 00:05 UTC (scheduled run)
+
+- **Sent:** "No new verified fits this week." 0 unverified, 0 stretch.
+- **Budget used:** 2 of 12 searches, 4 of 15 fetches (2 more failed DNS).
+- **Searches:** KC logistics/inventory/operations analyst 1st shift; remote entry-level supply chain data analyst. Garmin via careers API (keywords analyst, Olathe).
+- **Verified:** none.
+- **Garmin API (2026-12-07):** nothing new that fits. New since last run: Senior Data Analyst (Quantitative Research), req 23005 (senior, posted 12-03). Order Management Account Representative 1 (customer-facing). Planner 2 20280 and Aviation Data Analyst 20183 already sent.
+- **Dropped:** 6. GXO Inventory Control Analyst 1st Shift (filled), GXO Warehouse New Site Launch 1st Shift (filled), Blueprint Data Analyst - Supply Chain (greenhouse board bpcs shows no such role; Built In copy stale), Garmin Senior Data Analyst, Garmin Order Management Rep, Garmin QA/ERP/IT analysts (not fit).
+- **Not rechecked (no employer page opened):** Penske Material Control Analyst KC KS, Boulevard Brewing Logistics Analyst, Kuehne+Nagel Inventory Analyst 1st Shift (location unknown), LDC/CPKC/KU Health/Sysco leads from earlier runs.
+- **Blocked hosts:** careers.kuehne-nagel.com, www.tealhq.com (DNS, not allowed).
