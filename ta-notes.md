@@ -145,6 +145,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 - **DCS Mission Trainer** ("just build it", he designs): private
   [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:/Users/chris/claudes-dcs-mission-trainer`;
   app, exe, Stream Deck key (DCS profile 4,1). First flown 12-04. He flies the F-16C on **DCS Retribution 1.5.0**.
+  **12-06: browser UI on branch `browser-ui` (882468b), not merged**: his verdict on it decides the merge. The exe now launches the repo's code.
   Concerns and next checks: top of its `docs/notes.md`. **Weapon checklist text = Sonnet only** (rule in its CLAUDE.md).
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
