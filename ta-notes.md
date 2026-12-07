@@ -145,7 +145,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 - **DCS Mission Trainer** ("just build it", he designs): private
   [claudes-dcs-mission-trainer](https://github.com/nosv1/claudes-dcs-mission-trainer), clone `C:/Users/chris/claudes-dcs-mission-trainer`;
   app, exe, Stream Deck key (DCS profile 4,1). First flown 12-04. He flies the F-16C on **DCS Retribution 1.5.0**.
-  **12-06 evening: browser UI on branch `browser-ui` (last 0a33cb0), pushed, not merged.** He's used it ("looks good"):
+  **12-06 evening: browser UI merged to main (680a1bd, his go).** He's used it ("looks good"):
   3D map, SAM click details, flight timeline, time in reach, real map, planned route in AND out (egress = ingress reversed, his call),
   planned turns at 21k (Claude's call, told him). The exe in dist\ now launches the repo's .venv code (no rebuilds). **Next:** his
   verdict → merge to main; fly a trainer built with the reversed egress (untested in DCS); clicking a SAM and playing the timeline were only
