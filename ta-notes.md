@@ -181,7 +181,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   to Soma's CI once his TODO stubs are written; raise it when they are. **Remind him on the PC:** each repo needs
   `npm install` / `pip install -r requirements-dev.txt` once before Check works (he'll try to remember).
 
-0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-07, all live:** Dealer Trade on the
+0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-08, all live:** Northeast black bars gone, Lists sticky bar + jump to add box, Dealer Trades in three folding groups with the badge only for vAuto active (service @70; Table Name match is a guess, watch for an active trade under Not Active). **12-07, all live:** Dealer Trade on the
    spot card, badges, tap-VIN copy, icons, tooltips, old-sheet fill of 116 trades, iPhone scroll fix (not yet seen on
    his phone). **Paused (his call):** trim in Dimensions' Model. **12-04: Dimensions live** (service @67,
    main 0496a23); his to do: Copy From Import once, then the Length Emoji swap (formula in chat, logged in its notes). Also live 12-04 afternoon: Spec Search tick boxes (model stays one pick) and Resolved on every Issues row (page main 8dc3bf3); neither tried on iPhone. **12-03:** Edit Log, Edit Lot, Update Ready bar, Export Issue Note with dates (@62), Retail Duplicates list live (solver still his); Colors + neighbor rules live 16:16 (@64); he says Import is good too (not checked). **11-30:** Say button live (keyboard
