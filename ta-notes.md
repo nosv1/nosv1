@@ -111,6 +111,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   overlay for his YouTube VR streams (iRacing sim output → StreamXR → OBS, 1080p60; channel Mo v0). Brainstorm + six branding
   mockups on branch `claude/lucid-lovelace-x9ftwu` (`docs/ideas.md`, `docs/mockups/`); leaning Mo v0 Radio. Own telemetry
   reader; Soma stays his and may post calls to it later. Building since (12-03: its Stream Deck on/off button is in use); state in its notes.
+  **12-07:** maker logos on the tower (grey; McLaren speedmark), not yet seen live in OBS.
 - **Sim-racing rig accessories with Seth** (idea 11-22, no repo): came out of Seth's "$1k/week business" question
   after Chris said a dealer-tooling service would drain him. Seth designs and 3D-prints, Chris is the customer.
   Plan: a 30-minute competition check per item, then 10 sales in a month or kill it. Details: sessions/2026-11.md 11-22.
@@ -151,6 +152,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   fly a trainer built with the reversed egress (untested in DCS); clicking a SAM and playing the timeline were only
   tested by him, not by Claude. Open: walls vs cost (INGRESS inside a ring fails the plan); masking; Retribution's own route still unplanned.
   Concerns and next checks: top of its `docs/notes.md`. **Weapon checklist text = Sonnet only** (rule in its CLAUDE.md).
+  **12-07:** its CLAUDE.md now says up front that it's a sim (threats, SAMs, weapons are game objects; 8b143fd).
 - **DCS Flight Lead (12-02):** new local repo C:\Users\chris\dcs-flight-lead (no remote yet), a Lua mod giving DCS AI
   better decisions. Flight instructor mode; handoff in its docs/notes.md.
 - **APPLIED 11-30** to Data Analyst (20183), Test Engineer 1 (18464), GIS Tech 1 (21552) with the "All Three"
@@ -179,7 +181,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   to Soma's CI once his TODO stubs are written; raise it when they are. **Remind him on the PC:** each repo needs
   `npm install` / `pip install -r requirements-dev.txt` once before Check works (he'll try to remember).
 
-0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-04: Dimensions live** (service @67,
+0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-07, all live:** Dealer Trade on the
+   spot card, badges, tap-VIN copy, icons, tooltips, old-sheet fill of 116 trades, iPhone scroll fix (not yet seen on
+   his phone). **Paused (his call):** trim in Dimensions' Model. **12-04: Dimensions live** (service @67,
    main 0496a23); his to do: Copy From Import once, then the Length Emoji swap (formula in chat, logged in its notes). Also live 12-04 afternoon: Spec Search tick boxes (model stays one pick) and Resolved on every Issues row (page main 8dc3bf3); neither tried on iPhone. **12-03:** Edit Log, Edit Lot, Update Ready bar, Export Issue Note with dates (@62), Retail Duplicates list live (solver still his); Colors + neighbor rules live 16:16 (@64); he says Import is good too (not checked). **11-30:** Say button live (keyboard
    dictation; iPhone home-screen app has no speech API), Export compliance columns + DK buyer's-guide rule live.
    **12-01:** "H22 out of spot" by voice + tap the Undo bar / toast to open the spot, live. He didn't know the NATO
