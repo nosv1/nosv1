@@ -164,7 +164,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   ... Nov 2026 Garmin[ Test Engineer| GIS| All Three].pdf"; Claude wrote them, his call 11-29). Skipped: ERP Application
   Analyst (18857, Oracle), help desk (20488; support calls + on-call, his 11-17 "exhausts me"; backup way in only).
   Referrals: contacts listed by name on the forms (no links). All three used the "All Three" resume + letter.
-  **12-03: not selected for Test Engineer 1 (18464).** GIS (21552): under review; Data Analyst (20183): nothing yet.
+  **12-03: not selected for Test Engineer 1 (18464).** **12-07 13:41: not selected for any of the three** (he said so in session). Prep below is on hold; don't push it.
   **Test Engineer prep (12-02):** sheet claude.ai/artifact/3bP3N7EPfLoBnBbkPWjCWH; drills 1–7 done, resume block not
   drilled; **his to fill:** the MIDE answer (one tool, what it simulated, who used it). Log: sessions/2026-12.md 12-02.
   **Next prep: GIS** (projections, vector vs raster, QGIS basics, Ride Finder's OSM pipeline).
@@ -194,7 +194,10 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 1. **Otto**: HW1 in the repo's `docs/roadmap.md`. Give the real assignment, no warm-ups (10-17).
    Open sessions in otto-the-robot. Retry the Fuel depot download first. Design stays his.
 2. **iracing-soma: PARKED 12-06** (a friend he races with is building an AI race strategy engineer; wait to see
-   what it covers, then decide what's built and by whom). Decided 12-06: TTS Piper → Kokoro, not done yet; bench +
+   what it covers, then decide what's built and by whom). **12-07: the friend's tool arrived, "FGR Strategy 0.1.3"**
+   (C# SimHub plugin, "Michael"; in his Downloads). Claude reviewed it, read only: safe to install; it covers pit window,
+   fuel, damage, cautions, but **not the caught call or a spotter**. He wanted a sandbox; Windows Sandbox needs Pro (his PC
+   is Home); Claude's pick: restore point + real install. His decision on Soma still open. Review: sessions/2026-12.md 12-07. Decided 12-06: TTS Piper → Kokoro, not done yet; bench +
    numbers in the repo's notes. Before the park: flags, then the 60.9 s / 7.4 s outlier calls. Ask for his own approaches
    first. Follow the repo's `docs/notes.md`; open sessions in that repo, not here.
 3. **E-ink PCB** (12-04: Seth's interest, not his; only if Seth or he raises it): pick a display-only module (DFR0676 is a whole ESP32 board, so it's the
