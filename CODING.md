@@ -22,6 +22,8 @@ Claude does these without being reminded, in every repo:
 In Chris's own repos (iracing-soma, otto-the-robot) he writes the code; Claude reviews it against this file,
 tags each finding **fix now / noted / taste**, and sets up the tools and CI.
 
+UI work (a page, an overlay, spoken calls) also has [UI.md](UI.md); read it only then.
+
 ## The rules
 
 "Lint" means ESLint or Ruff; "types" means `tsc` or mypy, both strict. "Review" means nothing can check it
