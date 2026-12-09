@@ -220,6 +220,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    `Close-Rig.cmd`, `Desk-Audio.cmd`, `VR-Audio.cmd`, `AirPods-Audio.cmd` for Stream Deck. Open with him: Discord in/out
    set to Default? Buttons repointed? **AirPods untested** (shared 20 s wait written, not timed; needs them connected).
    Lint unverified since 11-28 (PSScriptAnalyzer gone; he installs, Claude lints). 5 s grace or 2 s?
+   **12-08:** Trading Paints "Access is denied" = it was elevated, likely relaunched by TP Updater after an update;
+   reopened from the Stream Deck it closes fine. If it sticks after an update: close by hand, or the admin scheduled
+   task (offered, his call). Log: sessions/2026-12.md 12-08 evening.
    **12-03: Claude edits the Stream Deck for him** (his call, for now). How: close the app (it has to be forced), back up
    `ProfilesV3` to `~/scripts/streamdeck-backups`, edit the page's `manifest.json` (keys are `column,row`
    from the top left), reopen with `--runinbk`. Check OBS and games first. `Start-DCS.ps1` + `DCS-Flat.cmd` / `DCS-VR.cmd`
