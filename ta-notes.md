@@ -45,7 +45,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   Details: the repo's `docs/notes.md`.
   Ticks off the 12_months skills map.
 - **iRacing race engineer**, a clean rewrite of Soma. **12-08: rewritten in C#, Claude builds, he
-  designs** (his arrangement; branch `claude/soma-build`, main is still Python). Spotter replaced DRE;
+  designs** (his arrangement). **12-10: main is the C# version** (his call); race database on `claude/race-db`
+  (every recording into SQLite, for strategy); his race goals pinned: finish, beat the iRating line, then time
+  (`docs/wiki/strategy-math.md`, each **?** awaits his sign-off). Spotter replaced DRE;
   Kokoro voice; settings app; tested against recordings (his rule: "recorded data drives development").
   How it works: the repo's `docs/wiki/`. Older history below.
   ([strategist](https://github.com/nosv1/strategist) stays a frozen ACC archive). First "useful"
@@ -185,7 +187,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
   `npm install` / `pip install -r requirements-dev.txt` once before Check works (he'll try to remember).
 
 0. **Lot Walk**: open sessions in claudes-lot and follow its `docs/notes.md`. **12-10, all live (main 9a6fc8d):** Showroom
-   Picks = every car with its key tag shown, Bring Up fits only its own model's holes, sync chip
+   Picks = every car with its key tag shown, folds in walking order (lot, section, spot; d580010), Bring Up fits only its own model's holes, sync chip
    taps to refresh lot + inventory ("Loading…" while Import reads), Keys To Get rows show every on chip (b60eb2a); Sticker Event reworked (pasted VIN list, oldest of each combo,
    Event Sticker compliance, Mark Added, badge; f5c6413, service @71). Nothing waiting on a preview. Dealer trade colors: he'll IMPORTRANGE Lot App Data's Dealer Trades tab. **12-08, all live:** Northeast black bars gone, Lists sticky bar + jump to add box, Dealer Trades in three folding groups with the badge only for vAuto active (service @70; Table Name match is a guess, watch for an active trade under Not Active); afternoon: every grouped list folds (folds.js), battery + lot-button badges, Retail holes hot pink (main 3914506). **12-07, all live:** Dealer Trade on the
    spot card, badges, tap-VIN copy, icons, tooltips, old-sheet fill of 116 trades, iPhone scroll fix (not yet seen on
