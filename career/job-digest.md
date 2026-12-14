@@ -128,3 +128,31 @@
 - **Dropped:** 6. GXO Inventory Control Analyst 1st Shift (filled), GXO Warehouse New Site Launch 1st Shift (filled), Blueprint Data Analyst - Supply Chain (greenhouse board bpcs shows no such role; Built In copy stale), Garmin Senior Data Analyst, Garmin Order Management Rep, Garmin QA/ERP/IT analysts (not fit).
 - **Not rechecked (no employer page opened):** Penske Material Control Analyst KC KS, Boulevard Brewing Logistics Analyst, Kuehne+Nagel Inventory Analyst 1st Shift (location unknown), LDC/CPKC/KU Health/Sysco leads from earlier runs.
 - **Blocked hosts:** careers.kuehne-nagel.com, www.tealhq.com (DNS, not allowed).
+
+## 2026-12-14 00:05 UTC (scheduled run)
+
+- **Sent:** 1 verified fit (GXO Operations Support Analyst), 2 unverified leads, 0 stretch.
+- **Budget used:** 8 of 12 searches, 8 of 15 fetches (4 failed: DNS/proxy).
+- **Searches:** KC logistics/inventory control analyst 1st shift (ATS hosts); transportation/ops analyst entry level KC/Lenexa/
+  Olathe/OP; remote entry-level supply chain data analyst; Penske Material Control Analyst KC; inventory/logistics/supply chain
+  analyst Lenexa/OP/KC; QTS Logistics Data Analyst (x2); operations research / inventory control analyst KC or remote.
+  Garmin via careers API (keywords analyst, logistics; Olathe).
+- **Verified (jobs.gxo.com, opened 2026-12-14, Apply button live):**
+  - **GXO, Operations Support Analyst - 1st Shift, Kansas City MO 64147** (Botts Rd site), posted 2026-12-07. Mon-Fri
+    7:00am-4:00pm. Pay not listed. Consolidate, track, trend and report operational data; build reporting tools so ops managers
+    spot problems in real time; process enhancements. Required: bachelor's or equivalent; 1 yr supply chain / distribution
+    systems; MS Office, Access, Project. No travel or clearance mentioned.
+    https://jobs.gxo.com/job/Kansas-City-Operations-Support-Analyst-1st-Shift-MO-64147-1306/1456407300/
+- **Unverified (employer site blocked):**
+  - **QTS Data Centers, Logistics Data Analyst, Overland Park KS (or remote per some copies):** reports and dashboards for supply
+    chain/logistics, SQL across source systems; Snowflake, data modeling, Oracle ERP preferred; board estimate $70-95k.
+    https://builtin.com/job/logistics-data-analyst/9708527
+  - **Penske Logistics, Material Control Analyst, Kansas City KS (Teal: "posted 3 days ago", entry level):** shipment tracking,
+    daily parts control, 1-3 yrs inventory/transportation preferred; shift unknown.
+    https://www.tealhq.com/job/material-control-analyst_7ea1a05980597389e3c260dc88334ed738f0c
+- **Garmin API (2026-12-14):** nothing new that fits. ERP Application Analyst - Supply Chain (req 21090) reposted 12-08, same IT
+  config role dropped 11-17. Material Handler 1st Shift 22611 (floor role).
+- **Dropped:** 5. Standard Beverage Supply Chain Analyst Lenexa req 1457 (iCIMS 410, still closed); GXO Yard and Dock Coordinator
+  1st Shift and Transportation/Supply Chain Supervisors (coordinator/supervisor, not analyst); Garmin ERP Application Analyst;
+  Watco Purchasing Analyst (buyer). LDC, CPKC, KU Health, Sysco leads not rechecked.
+- **Blocked hosts:** www.penskelogistics.com, www.pensketruckleasing.com, www.kansasworks.com (DNS), qtsdatacenters.com (proxy 403).
