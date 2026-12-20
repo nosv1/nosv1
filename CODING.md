@@ -28,8 +28,9 @@ UI work (a page, an overlay, spoken calls) also has [UI.md](UI.md); read it only
 ## Where else does it live
 
 His rule (2026-12-19): "a human developer fixes an error and then thinks, where else would this error lie? Or like,
-where else is this behavior likely to be?" A fix that stops at the line in front of it leaves its twins behind. After
-each fix or change in behaviour:
+where else is this behavior likely to be?" And not just errors (his, same day): "possible inconsistencies throughout
+the code. We try to be as clean and consistent as possible everywhere." A fix that stops at the line in front of it
+leaves its twins behind. After each fix or change in behaviour:
 
 1. **The same mistake elsewhere.** Name the kind of mistake, not just the line (a computed property that reflection
    reads as a setting; rounding that cuts into a range; a lap counted that shouldn't be) and search for that pattern.
@@ -38,7 +39,10 @@ each fix or change in behaviour:
 3. **Everything that describes the old behaviour.** Docs, wiki, backlog, notes, UI text and hints, test names and
    comments: search for the old words.
 4. **Why it slipped through.** If a test could catch the whole kind of mistake, add it.
-5. **What stood out while reading.** Reading code for one task shows other things that look wrong. Don't pass them
+5. **The same thing done two ways.** An inconsistency is a finding even when nothing breaks: names, wording, units,
+   how a number is shown, where a setting sits, two helpers doing one job, one pattern for a problem here and another
+   there. Bring the change in line with the rest, or the rest in line with it, and say which.
+6. **What stood out while reading.** Reading code for one task shows other things that look wrong. Don't pass them
    over: a quick one in the change's scope gets fixed with it; the rest go in the reply as a short list, tagged
    **fix now / noted**, and into the backlog if he wants.
 
