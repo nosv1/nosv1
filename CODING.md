@@ -18,11 +18,38 @@ Claude does these without being reminded, in every repo:
    strict types, the baselines, and the tests that cover the change. Don't push and let CI find it.
 3. **In the reply, say which rules the change touched and that the checks passed**, or show what failed.
 4. **New and changed code meets every rule in full.** The baselines hold old findings only (see below).
+5. **After every fix or change, ask where else it lives** (next section) before calling it done.
 
 In Chris's own repos (iracing-soma, otto-the-robot) he writes the code; Claude reviews it against this file,
 tags each finding **fix now / noted / taste**, and sets up the tools and CI.
 
 UI work (a page, an overlay, spoken calls) also has [UI.md](UI.md); read it only then.
+
+## Where else does it live
+
+His rule (2026-12-19): "a human developer fixes an error and then thinks, where else would this error lie? Or like,
+where else is this behavior likely to be?" A fix that stops at the line in front of it leaves its twins behind. After
+each fix or change in behaviour:
+
+1. **The same mistake elsewhere.** Name the kind of mistake, not just the line (a computed property that reflection
+   reads as a setting; rounding that cuts into a range; a lap counted that shouldn't be) and search for that pattern.
+2. **The same feature elsewhere.** Every similar control, call or number changes with it, through shared code where it
+   can (one dropdown component, not copies; one lookup for a number two pages show).
+3. **Everything that describes the old behaviour.** Docs, wiki, backlog, notes, UI text and hints, test names and
+   comments: search for the old words.
+4. **Why it slipped through.** If a test could catch the whole kind of mistake, add it.
+5. **What stood out while reading.** Reading code for one task shows other things that look wrong. Don't pass them
+   over: a quick one in the change's scope gets fixed with it; the rest go in the reply as a short list, tagged
+   **fix now / noted**, and into the backlog if he wants.
+
+Keep it bounded: search and read the hits, not the whole repo. Say in the reply what the sweep found, what it fixed
+and what it left, and why.
+
+The day it came from (iracing-soma, 12-19): a helper property on the settings class failed the settings tests and was
+moved; no one asked where else today's changes had left something stale. The sweep, once asked for, found the old
+behaviour still described in the wiki, a human test, the mission page, the backlog, a panel hint, a call's description
+and a test comment, and the Debrief still using a placeholder fuel cost the briefing had just replaced. Earlier the same
+day, one dropdown was improved and the other two were left as they were.
 
 ## The rules
 
