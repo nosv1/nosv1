@@ -156,3 +156,34 @@
   1st Shift and Transportation/Supply Chain Supervisors (coordinator/supervisor, not analyst); Garmin ERP Application Analyst;
   Watco Purchasing Analyst (buyer). LDC, CPKC, KU Health, Sysco leads not rechecked.
 - **Blocked hosts:** www.penskelogistics.com, www.pensketruckleasing.com, www.kansasworks.com (DNS), qtsdatacenters.com (proxy 403).
+
+## 2026-12-21 00:05 UTC (scheduled run)
+
+- **Sent:** "No new verified fits this week." 3 unverified leads, 0 stretch.
+- **Budget used:** 11 of 12 searches, 11 of 15 fetches (7 refused by the proxy; Garmin returned an error page).
+- **Searches:** KC logistics/inventory control analyst 1st shift (ATS hosts); transportation/supply chain/ops analyst entry level
+  KC/Lenexa/Olathe/OP; KC rail logistics / shipment tracking (BNSF, CPKC, UP, Cargill, ADM, Bunge); inventory/logistics analyst
+  Olathe/Lenexa/Belton/KCK M-F; A&K Railroad Materials Rail Logistics Specialist; remote entry-level supply chain data analyst;
+  Honeywell KCNSC analyst roles; AWG/Hill's/DFA/Hallmark logistics analyst; Honeywell Project Analyst I; AWG Regulated Analyst;
+  KC logistics analyst on Greenhouse/Lever/Workday/Ashby.
+- **Garmin:** careers.garmin.com/api/jobs answered HTTP 200 with a "Temporarily Unavailable" page (3 tries, incl. browser UA).
+  Not blocked by the proxy; site-side outage. Garmin unchecked this week.
+- **GXO KC analyst search (jobs.gxo.com, 2026-12-21):** nothing new. Operations Support Analyst 1st Shift (sent 12-14) still
+  listed; Implementation Analyst 2nd Shift (dropped before); Operations Analyst 1st Shift is Oklahoma City (out of area).
+- **Verified:** none.
+- **Unverified (employer sites blocked):**
+  - **A&K Railroad Materials, Rail Logistics Specialist, Kansas City KS (2131 S 74th St):** rating and routing rail car shipments
+    across North America, tracking cars to on-time delivery; asks supply chain/transportation/logistics experience; shift, pay and
+    date unknown. Job system is Paylocity (blocked). Board copy:
+    https://www.ziprecruiter.com/k/tl/AAL3O2wIMMwnv-A3YXH04d2Hiq_oMzTKFAhBOirRBu7b9fNCivPEgJZs7oNl3UeWX7utJYYe9JR0KFhdjbpT4PfPi9xEeHqhHBzRcu4YkRkz2bpaRdEzrt45fpPcuU2CUtwSyWwDvik2Jq0QDrwOtfLWHmk32z1_UvCeU4hhnzC4uRjZyhIKgYAqPJfLMHi9cz6g2s-I_tMxDJKF
+  - **Honeywell KCNSC, Project Analyst I (Supply Chain Analyst):** materials planning, inventory, production flow; entry level;
+    **must be able to obtain a DOE Q clearance** (US citizenship). Posted 2026-08-18 per board copy; location shown as KC MO /
+    Overland Park. careers.honeywell.com blocked. https://www.kansasworks.com/jobs/13643145
+  - **AWG Enterprises (Associated Wholesale Grocers), Regulated Analyst, Kansas City KS, onsite:** assigns inbound orders to
+    third-party carriers, tracks daily load arrivals; some carrier coordination and occasional outside-hours support (borderline
+    on the no-contact / day-shift filters). Date unknown. https://www.tealhq.com/job/regulated-analyst_7ea1a270c9cd62e9cbd1fe2ebf34ebc97cc4a
+- **Dropped:** 6. Cargill Rail Execution Specialist (posted 08-06, 2 yrs, site blocked; carried from 11-23); LDC Junior Logistics
+  Analyst (SmartRecruiters still blocked; April posting); AWG Senior Manager Inventory (senior); DFA Co-Pack Inventory Analyst
+  (Joplin); Honeywell Senior Project Analyst (5 yrs); Boulevard/Duvel Logistics Analyst (careerplug still blocked).
+- **Blocked hosts:** careers.cargill.com, jobs.smartrecruiters.com, recruiting.paylocity.com, careers.honeywell.com,
+  www.awginc.com, https-www-boulevard-com-about-join-the-team.careerplug.com (proxy 403).
