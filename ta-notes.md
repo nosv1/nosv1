@@ -205,7 +205,9 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    **Resume with:** Lot Walk's Export tab, **designed 11-19 16:02 with his calls** (migration.md Step 6: service writes it; grid columns + 4 combo columns drop; Lot Walk must compute To Retail before cutover). **CUT OVER 11-19 ~18:05**: Inventory_Extra computes in Import, verified. Also built 11-19: Export tab, Issues in Lot Walk, combo flags (☝️🧓2️⃣📦) in Lot Walk, full-VIN paste. Left: migration.md bottom (cleanup, Lookups refresh, manifest idea). Duplicate Rodeo = his swap-solver piece (instructor mode). **Next:** Audit New/Used tables + 3 Used views in Import (docs/used-audit-formulas.md); rule 6 preview click-through; rule 9 call; then Lot Walk views (Counts, No Spot, DT Options). Handoff: claudes-lot `docs/migration.md`. Claude has a paired read-only device (token in `~/.lot-walk`, never printed).
 1. **Otto**: HW1 in the repo's `docs/roadmap.md`. Give the real assignment, no warm-ups (10-17).
    Open sessions in otto-the-robot. Retry the Fuel depot download first. Design stays his.
-2. **iracing-soma: ACTIVE again 12-08, C#, Claude builds, he designs** (unparked; he decided). One evening built
+2. **iracing-soma, 12-24 09:08: race outlook designed by voice, nothing built.** Start from the 12-24 handoff in its
+   `docs/notes.md`: ask whether to build the pit window scoring; the tyre model is what the rest waits on. Older:
+   **iracing-soma: ACTIVE again 12-08, C#, Claude builds, he designs** (unparked; he decided). One evening built
    the C# port, spotter (DRE gone), Kokoro, settings app (Track spots map, When-it's-said grid), race history, SoF /
    iRating line, pace car, flags, "car alongside" at starts; 120 tests, golden transcripts of every recording, CI green.
    **Resume with:** the open design calls at the top of the repo's `docs/backlog.md` (passed milestones, laps-left
