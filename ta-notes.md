@@ -238,6 +238,8 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
    `ProfilesV3` to `~/scripts/streamdeck-backups`, edit the page's `manifest.json` (keys are `column,row`
    from the top left), reopen with `--runinbk`. Check OBS and games first. `Start-DCS.ps1` + `DCS-Flat.cmd` / `DCS-VR.cmd`
    are new. **DCS VR button untested**; Liberation as admin is his word only.
+   **12-27:** Virtual Stream Deck (model `UI Stream Deck`; `VSD2/WiFi` is Stream Deck Mobile) holds copies of 14
+   profiles, independent of the physical deck; he clicks it in VR via the mirrored desktop. Untested: plugin buttons from it.
 8. **Fitting ball** (11-28, open): he owes why an off-axis cartridge keeps the hole flush; Q's answers (most-changed
    setting, ranges/steps, plug cost/count, insert cracking). Offer the idea note again if he picks it up.
 9. **Winter itch is here (11-29 afternoon log).** He wants a less undesirable money maker. **12-27: he raised it again; "one extra hour a day" report (private doc), log 12-27.** Lot Walk as a product is
