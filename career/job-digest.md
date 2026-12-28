@@ -187,3 +187,33 @@
   (Joplin); Honeywell Senior Project Analyst (5 yrs); Boulevard/Duvel Logistics Analyst (careerplug still blocked).
 - **Blocked hosts:** careers.cargill.com, jobs.smartrecruiters.com, recruiting.paylocity.com, careers.honeywell.com,
   www.awginc.com, https-www-boulevard-com-about-join-the-team.careerplug.com (proxy 403).
+
+## 2026-12-28 00:06 UTC (scheduled run)
+
+- **Sent:** "No new verified fits this week." 2 unverified leads, 0 stretch.
+- **Budget used:** 12 of 12 searches, 14 of 15 fetches (10 of them failed: 9 refused by the proxy, 1 host unreachable).
+- **Searches:** KC/Olathe/Lenexa/OP logistics and inventory analyst; KC supply chain/transportation/ops analyst (ATS hosts); remote
+  entry-level supply chain/logistics analyst (x2); CSCS Strategic Supply Inventory Analyst (x2); SPX Inventory Analyst Olathe; CEVA
+  Inventory Analyst Olathe; KC railcar tracking/rail logistics; Garmin Olathe analyst roles; KC inventory control/logistics/fleet
+  analyst day shift; Mechanix Wear + Ford inventory analyst.
+- **Garmin:** careers.garmin.com/api/jobs still answers HTTP 200 with a "Temporarily Unavailable" page (2 tries), second week in a row;
+  careers-garmin.icims.com unreachable (502). Site-side, not our allowlist. Garmin unchecked since 12-14.
+- **Changed since sent:** GXO Operations Support Analyst 1st Shift (sent 12-14) now says "this position has been filled" (opened 2026-12-28).
+- **Verified:** none.
+- **Unverified (read only as search-result summaries; no posting page opened, dates unknown):**
+  - **Centralized Supply Chain Services (Applebee's/IHOP purchasing co-op), Strategic Supply Inventory Analyst, Lenexa KS, hybrid:**
+    tracks inventory across suppliers and distributors, reports transfer timing and disruptions. $55-70k on one copy (others differ);
+    shift not stated.
+    You have: MS in CS, Python, SQL, Apps Script automation of vehicle inventory. Missing: freight/logistics management experience
+    (copies ask 1-3 yrs inventory with freight, or 1 yr preferred); supplier-side inventory.
+    https://www.simplyhired.com/job/u4DYFNpnYTOnvp_EI5NEDybN7yDkeH74Lrl9x5GdsWX_sMlexMz_ww
+  - **Mechanix Wear, Inventory Analyst, Kansas City MO 64153:** ERP product setup, inventory reporting. $50-65k (Indeed) or $50-70k
+    (Glassdoor); shift not stated. You have: same as above. Missing: ERP experience; 3-5 yrs supply planning (preferred, not required).
+    https://www.indeed.com/q-mechanix-wear-l-kansas-city,-mo-jobs.html (board search page; no direct link found)
+- **Dropped:** 8. GXO Manager Trade Compliance (manager), Implementation Analyst (2nd shift), Operations Analyst (Oklahoma City); Black &
+  Veatch Sr Logistics Operations Analyst (senior); Ford Regional Inventory Analyst KC (maintenance-parts inventory, asks leadership,
+  $84-141k band, site blocked); A&K Railroad Logistics Coordinator (customer updates, dispatch experience); CEVA Inventory Analyst
+  Olathe (Jan 2025 copies) and Inventory Control Analyst Liberty (night/rotating). KU Health, QTS, Penske, AWG, Honeywell, Sysco leads
+  not rechecked (KU Health site still blocked).
+- **Blocked hosts:** www.cscscoop.com (guessed address), jobs.kansashealthsystem.com, careers.spx.com, jobs.cmacgm-group.com (CEVA),
+  www.simplyhired.com, freehire.me, jobmesh.io, www.mechanix.com, www.careers.ford.com (proxy 403).
