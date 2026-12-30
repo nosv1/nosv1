@@ -207,7 +207,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 1. **Otto**: HW1 in the repo's `docs/roadmap.md`. Give the real assignment, no warm-ups (10-17).
    Open sessions in otto-the-robot. Retry the Fuel depot download first. Design stays his.
 2. **iracing-soma, 12-30: safety car window designed and signed off (his)**, in its `docs/backlog/strategy.md`; waits on a measured caution-lap burn (pre-race step). Tyre call parked. Before that, **12-24 09:08: race outlook designed by voice, nothing built.** Start from the 12-24 handoff in its
-   `docs/notes.md`: ask whether to build the pit window scoring; the tyre model is what the rest waits on. Older:
+   `docs/notes.md`: ask whether to build the pit window scoring. **Stale since:** fuel and tyre costs are built (strategy-math.md sections 10 and 13, from practice runs; costed strategies use them) — check the repo, not this line (he caught it 12-30). Older:
    **iracing-soma: ACTIVE again 12-08, C#, Claude builds, he designs** (unparked; he decided). One evening built
    the C# port, spotter (DRE gone), Kokoro, settings app (Track spots map, When-it's-said grid), race history, SoF /
    iRating line, pace car, flags, "car alongside" at starts; 120 tests, golden transcripts of every recording, CI green.
