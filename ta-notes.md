@@ -26,7 +26,7 @@ on 2026-10-10). From now on, one file per month: `sessions/YYYY-MM.md`.
 
 ## Where things stand
 
-**Updated 2026-12-30 15:50 CST** (Lot Walk, Soma strategy, overlay lines; others as of 11-26) from every repo's own notes (last full pass 10-26 19:00 CDT; PCB untouched since 10-11). Hub moved here from
+**Updated 2026-12-30 16:38 CST** (Lot Walk, Soma strategy, overlay lines; others as of 11-26) from every repo's own notes (last full pass 10-26 19:00 CDT; PCB untouched since 10-11). Hub moved here from
 [12_months](https://github.com/nosv1/12_months) on 10-10, history included.
 
 - **The robotics curriculum is no longer the path** (decisions.md 10-10). The syllabus stays as a
